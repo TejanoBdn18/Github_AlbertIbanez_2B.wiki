@@ -7,8 +7,9 @@ Imagen UVs:
 
 
 
-| Tables        | Are           | Cool  |
+| UVS           | Polys         | Real? |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| 256*256       | +2500         |   no  |
+| 512*512       | +2500         |   no  |
+| 1024*1024     | +2500         |   si  |
+| 2048*2048     | +2500         |   si  |
